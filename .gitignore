@@ -62,9 +62,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -156,9 +153,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
-.env.production
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -204,7 +198,6 @@ dist
 .pnp.*
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -221,3 +214,4 @@ Thumbs.db
 
 # Fly.io
 .fly/
+config.bat
